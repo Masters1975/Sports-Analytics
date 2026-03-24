@@ -99,15 +99,8 @@ This is a personal portfolio project, but suggestions are welcome. If you spot a
 
 **[Your Name]**
 - GitHub: [@MASTERS1975](https://github.com/MASTERS1975)
-- LinkedIn: [linkedin.com/in/yourprofile](https://linkedin.com/in/yourprofile)
-- Email: your@email.com
+- Email: mastersben.15@gmail.com
 
----
-
-## 📄 License
-
-This project is licensed under the MIT License — see [LICENSE](./LICENSE) for details.  
-Data remains subject to the terms of each respective data provider.
 
 ---
 
