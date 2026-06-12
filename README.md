@@ -1,14 +1,8 @@
 # 🏈 Sports Analytics
 
-> Turning raw sports data into actionable insights — one dataset at a time.
+This repo is a personal portfolio of sports analytics projects covering the NFL, EPL and more. Each project uses publicly available data to explore performance trends, build predictive models, and visualise findings in a clear and reproducible way.
 
----
-
-## 📌 Overview
-
-This repository is a personal portfolio of sports analytics projects covering the NFL, EPL, MLB, and more. Each project uses publicly available data to explore performance trends, build predictive models, and visualise findings in a clear and reproducible way.
-
-Whether you're a fellow analyst, a recruiter, or just curious — everything here is documented to be fully reproducible from scratch.
+Whether you're a fellow analyst, a recruiter, or just curious,  everything here is documented here to give insights into the sports that we love.
 
 ---
 
@@ -33,26 +27,19 @@ sports-analytics/
 
 | # | Project | Sport | Description | Tools |
 |---|---------|-------|-------------|-------|
-| 01 | [NFL Scoring Trends](./notebooks/01_nfl_scoring_trends.ipynb) | 🏈 NFL | How has scoring evolved over the past decade? | pandas, matplotlib |
-| 02 | [QB Efficiency Model](./notebooks/02_qb_efficiency.ipynb) | 🏈 NFL | Rating QB performance beyond traditional passer rating | pandas, seaborn |
-| 03 | [NBA Shot Quality Analysis](./notebooks/03_nba_shot_quality.ipynb) | 🏀 NBA | Expected points vs actual output by shot zone | nba_api, plotly |
-| 04 | [Win Probability Model](./notebooks/04_win_probability.ipynb) | 🏈 NFL | In-game win probability using play-by-play data | scikit-learn, nfl_data_py |
-
-> More projects added regularly. Watch or star the repo to follow along.
+| 01 | Golf Major Trends | Golf | Deep diving into the 4 major mens golf events in the calendar year | 
+| 02 | Fifa World Cup 2026 | Football | What did adding more teams mean for the world Cup? / Where should the World Cup be?
+| 03 | Wales Rugby | Rugby | The rise and Fall of Welsh Rugby  
 
 ---
 
 ## 📡 Data Sources
 
-All data used in this repository is publicly available. No proprietary or licensed data is committed to this repo.
+All data used in this repository is publicly available.
 
 | Source | Description | Access |
 |--------|-------------|--------|
-| [nfl_data_py](https://github.com/nflverse/nfl_data_py) | NFL play-by-play, rosters, schedules | `pip install nfl_data_py` |
-| [nba_api](https://github.com/swar/nba_api) | NBA stats, shot charts, player data | `pip install nba_api` |
-| [pybaseball](https://github.com/jldbc/pybaseball) | MLB Statcast, FanGraphs, Baseball Reference | `pip install pybaseball` |
-| [ESPN Unofficial API](https://site.api.espn.com/apis/site/v2/sports/) | Scores, schedules, standings | Public — no key required |
-| [API-Sports](https://api-sports.io/) | Multi-sport stats and odds | Free tier available |
+
 
 
 
@@ -77,15 +64,6 @@ All data used in this repository is publicly available. No proprietary or licens
 - Predictive modelling (regression, classification, win probability)
 - Data visualisation with narrative context
 - Clean, reproducible, and well-documented analytical workflows
-
----
-
-## 🗺️ Roadmap
-
-- [ ] Add NFL Draft value analysis
-- [ ] Build an interactive dashboard with Streamlit
-- [ ] Publish written breakdowns alongside each notebook
-- [ ] Add automated data refresh via GitHub Actions
 
 ---
 
